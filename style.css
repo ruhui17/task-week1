@@ -154,7 +154,7 @@ body{
 }
 
 .header-bg{
-    background-image: url(/img/hero.png);
+    background-image: url(./img/hero.png);
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
