@@ -1,0 +1,201 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100..900&display=swap');
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css");
+
+*, *::before, *::after{
+    box-sizing: border-box;
+}
+
+:root{
+    --primary-100: #F5FEE7;
+    --primary-400: #57A203;
+    --neutral-0: #fff;
+    --neutral-100: #F8F9FA;
+    --neutral-300: #DEE2E6;
+    --neutral-600: #6C757D;
+    --neutral-900: #212529;
+
+}
+
+img{
+    vertical-align: middle;
+}
+
+a{
+    color: var(--primary-400);
+    text-underline-offset: 4px;
+    display: block;
+}
+
+body{
+    font-family: "Noto Sans TC", sans-serif;
+    font-size: 16px;
+    line-height: 150%;
+    letter-spacing: 5%;
+    color: var(--neutral-900);
+}
+
+.container{
+    width: 856px;
+    margin: 0 auto;
+}
+
+.container-pd110{
+    width: 856px;
+    margin: 0 auto;
+    padding-left: 110px;
+    padding-right: 110px;
+    border-bottom: 1px solid #000;
+}
+
+.h1{
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 120%;
+}
+.h3{
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 120%;
+}
+
+.h4{
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 120%;
+}
+
+.h5{
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 120%;
+}
+
+.text-sm{
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 150%;
+}
+
+.text-white{
+    color: var(--neutral-0);
+}
+
+.text-neutral-600{
+    color: var(--neutral-600);
+}
+
+.text-neutral-900{
+    color: var(--neutral-900);
+}
+
+.text-primary-400{
+    color: var(--primary-400);
+}
+
+.bg-primary-100{
+    background-color: var(--primary-100);
+}
+
+.bg-neutral-100{
+    background-color: var(--neutral-100);
+}
+
+.py-64{
+    padding-top: 64px;
+    padding-bottom: 64px;
+}
+
+.pr-8{
+    padding-right: 8px;
+}
+
+.pl-8{
+    padding-left: 8px;
+}
+
+.pb-4{
+    padding-bottom: 4px;
+}
+
+.pb-16{
+    padding-bottom: 16px;
+}
+
+.pb-48{
+    padding-bottom: 48px;
+}
+
+.p-32{
+    padding: 32px;
+}
+
+.mb-4{
+    margin-bottom: 4px;
+}
+
+.mb-12{
+    margin-bottom: 12px;
+}
+
+.mb-16{
+    margin-bottom: 16px;
+}
+
+.mb-24{
+    margin-bottom: 24px;
+}
+
+.mb-48{
+    margin-bottom: 48px;
+}
+
+.b-b-1{
+    border-bottom: 1px solid var(--neutral-300);
+}
+
+.header-bg{
+    background-image: url(/img/hero.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding: 151px 0;
+    text-align: center;
+}
+
+.begin-text{
+    text-align: center;
+    border-radius: 12px;
+}
+
+.about-pic{
+    max-width: 100%;
+    height: auto;
+}
+
+.pd-lr-110{
+    padding-left: 110px;
+    padding-right: 110px;
+}
+
+.history-line{
+    border-left: 1px solid var(--neutral-900);
+}
+
+.history-list{
+    list-style-type: disc;
+    padding-left: 24px;
+}
+
+.idea-list{
+    padding-left: 12px;
+    border-left: 3px solid var(--neutral-300);
+}
+
+.bi{
+    padding-right: 8px;
+    vertical-align: bottom;
+}
+
+.footer-text{
+    text-align: center;
+}
