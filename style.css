@@ -39,13 +39,18 @@ body{
     margin: 0 auto;
 }
 
-.container-pd110{
+.pic-container{
+    width: 1076px;
+    margin: 0 auto;
+}
+
+/* .container-pd110{
     width: 856px;
     margin: 0 auto;
     padding-left: 110px;
     padding-right: 110px;
     border-bottom: 1px solid #000;
-}
+} */
 
 .h1{
     font-size: 40px;
